@@ -1,7 +1,7 @@
 ### Install Steps
 
 ### Clone Repository 
-follow steps here (for both command line or GitHub for Desktop)
+follow steps [here](https://help.github.com/articles/cloning-a-repository/)(for both command line or GitHub for Desktop)
 
 ### Install Node.js
 Visit the [Node.js Download Page](https://nodejs.org/en/download/) and download the latest version for your OS.
