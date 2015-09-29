@@ -22,3 +22,7 @@ inside of the terminal enter the following command:
 Install webpack and webpack-dev-server with the following (may have to prepend with `sudo` on Mac/Linux):
 
 `npm install -g webpack webpack-dev-server`
+
+### Run the server
+
+`npm start`
