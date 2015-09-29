@@ -1,4 +1,4 @@
-Install Steps
+### Install Steps
 
 ### Clone Repository 
 follow steps here (for both command line or GitHub for Desktop)
